@@ -7,30 +7,34 @@ authors = [
     { name = "yatharth2005", email = "yatharthshukla2005@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = [
-  "fastapi",
-  "uvicorn[standard]",
-  "pydantic-settings",
-  "python-dotenv",
-  "langchain",
-  "langchain-core",
-  "langchain-groq",
-  "langchain-google-genai",
-  "langchain-text-splitters",
-  "langmem",
-  "chromadb",
-  "streamlit",
-  "requests",
-  "email-validator",
-  "google-genai",
-  # Optional local embedding stack (disabled to keep EC2 image size low):
-  # "sentence-transformers",
-  # "torch",
-]
 
-[project.scripts]
-ai-insurance-customer-agent = "ai_insurance_customer_agent:main"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "python-dotenv",
+    "langchain",
+    "langchain-core",
+    "langchain-groq",
+    "langchain-google-genai",
+    "langchain-text-splitters",
+    "langmem",
+    "chromadb",
+    "streamlit",
+    "requests",
+    "email-validator",
+    "google-genai",
+]
 
 [build-system]
 requires = ["uv_build>=0.12.1,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+  "playwright>=1.58.0",
+  "pytest",
+]
