@@ -291,7 +291,7 @@ Create a `.env` file in the project root:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
-GROQ_MODEL=llama-3.1-8b-instant
+GROQ_MODEL=openai/gpt-oss-20b
 LLM_TEMPERATURE=0.2
 
 GOOGLE_API_KEY=your_google_api_key
